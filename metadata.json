@@ -1,0 +1,6 @@
+{
+  "name": "Tunisia-Sat Forum",
+  "description": "أسرع تطبيق لتصفح منتدى تونيزيا سات ومتابعة آخر الأخبار والإعلانات والفضائيات بالتنبيهات المباشرة",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
